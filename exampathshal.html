@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exam Pathshala | प्रतियोगी परीक्षा तैयारी</title>
+<style>
+:root{--navy:#13243a;--blue:#2357d6;--gold:#f3b63f;--ink:#172338;--muted:#617087;--bg:#f5f7fb;--white:#fff;--green:#13855b}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:white;padding:15px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.brand{font-size:1.25rem;font-weight:800}.brand span{color:var(--gold)}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:.95rem}
+.hero{padding:65px 6% 55px;background:linear-gradient(125deg,#14243c,#2357d6);color:white;display:grid;grid-template-columns:1.5fr 1fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(2rem,4vw,3.3rem);line-height:1.25;margin:10px 0}.hero p{font-size:1.1rem;color:#e1e9ff;max-width:650px}
+.btn{display:inline-block;border:0;border-radius:10px;padding:12px 18px;background:var(--gold);color:#19253a;font-weight:750;text-decoration:none;cursor:pointer;margin:6px 6px 6px 0}
+.btn.secondary{background:white;color:var(--blue)}.hero-card{background:#ffffff15;border:1px solid #ffffff30;border-radius:20px;padding:24px}
+.hero-card h3{margin-top:0}.hero-card li{margin:8px 0}
+main{padding:35px 6%}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;flex-wrap:wrap;margin-bottom:18px}.section-head h2{margin:0;font-size:1.65rem}.section-head p{margin:0;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:white;border:1px solid #e4e9f1;border-radius:16px;padding:20px;box-shadow:0 4px 16px #17233808}.card h3{margin:8px 0}.card p{color:var(--muted);margin:6px 0 14px}.icon{font-size:2rem}
+.pill{display:inline-block;background:#eaf0ff;color:#234db5;border-radius:20px;padding:4px 10px;font-size:.8rem;font-weight:700}
+.feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.feature{background:white;border-radius:14px;padding:18px;border:1px solid #e4e9f1}
+.feature strong{display:block;margin:5px 0}.feature small{color:var(--muted)}
+#quiz{background:#fff;border:1px solid #e4e9f1;border-radius:18px;padding:22px;max-width:800px}
+.option{display:block;padding:12px;margin:9px 0;border:1px solid #dbe2ed;border-radius:10px;cursor:pointer}.option:hover{background:#f0f4ff}
+#feedback{font-weight:700;margin-top:10px}
+footer{background:var(--navy);color:white;padding:30px 6%;margin-top:25px}footer p{color:#d0d9e7}
+input,textarea{width:100%;padding:12px;border:1px solid #dbe2ed;border-radius:10px;font:inherit;margin:7px 0}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.feature-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:550px){header{padding:14px 5%}nav{gap:12px}.hero,main{padding-left:5%;padding-right:5%}.cards,.feature-grid{grid-template-columns:1fr}.hero{padding-top:40px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">📘 <span>Exam</span> Pathshala</div>
+  <nav><a href="#courses">पाठ्यक्रम</a><a href="#practice">MCQ अभ्यास</a><a href="#resources">अध्ययन सामग्री</a><a href="#contact">संपर्क</a></nav>
+</header>
+<section class="hero">
+ <div>
+  <span class="pill">आपकी तैयारी • आपका लक्ष्य</span>
+  <h1>सपनों की नौकरी की तैयारी,<br>अब एक ही जगह</h1>
+  <p>राजस्थान और भारत की प्रतियोगी परीक्षाओं के लिए पाठ्यक्रम, नोट्स, अभ्यास प्रश्न और मॉक टेस्ट का एक सरल अध्ययन मंच।</p>
+  <a class="btn" href="#courses">परीक्षाएँ देखें</a><a class="btn secondary" href="#practice">अभी अभ्यास करें</a>
+ </div>
+ <div class="hero-card">
+  <h3>🎯 अपनी तैयारी को दिशा दें</h3>
+  <ul><li>परीक्षा अनुसार अध्ययन सामग्री</li><li>रोज़ाना MCQ अभ्यास</li><li>विषयवार नोट्स</li><li>स्वयं का मूल्यांकन</li></ul>
+ </div>
+</section>
+<main>
+<section id="courses">
+ <div class="section-head"><h2>हमारी परीक्षाएँ</h2><p>अपनी परीक्षा चुनें और तैयारी शुरू करें</p></div>
+ <div class="cards">
+  <article class="card"><div class="icon">🏛️</div><span class="pill">राजस्थान</span><h3>RAS / राज्य सेवा</h3><p>राजस्थान इतिहास, भूगोल, राजनीति, अर्थव्यवस्था और सामान्य अध्ययन।</p><a class="btn" href="#resources">सामग्री देखें</a></article>
+  <article class="card"><div class="icon">👮</div><span class="pill">राजस्थान</span><h3>पुलिस / SI / कांस्टेबल</h3><p>सामान्य ज्ञान, रीजनिंग, कानून संबंधी विषय और अभ्यास प्रश्न।</p><a class="btn" href="#practice">अभ्यास करें</a></article>
+  <article class="card"><div class="icon">🧑‍💼</div><span class="pill">केंद्र व राज्य</span><h3>SSC / रेलवे / अन्य</h3><p>गणित, रीजनिंग, सामान्य विज्ञान और सामान्य जागरूकता।</p><a class="btn" href="#resources">सामग्री देखें</a></article>
+  <article class="card"><div class="icon">🧑‍🏫</div><span class="pill">शिक्षक भर्ती</span><h3>REET / शिक्षक परीक्षाएँ</h3><p>शिक्षण अभिरुचि, विषय ज्ञान और परीक्षा-केंद्रित तैयारी।</p><a class="btn" href="#resources">सामग्री देखें</a></article>
+  <article class="card"><div class="icon">🗂️</div><span class="pill">लिपिकीय</span><h3>पटवारी / VDO / LDC</h3><p>राजस्थान GK, कंप्यूटर, गणित, हिंदी और तर्कशक्ति।</p><a class="btn" href="#practice">अभ्यास करें</a></article>
+  <article class="card"><div class="icon">🇮🇳</div><span class="pill">राष्ट्रीय</span><h3>UPSC / अन्य</h3><p>सिविल सेवा की आधारभूत अध्ययन सामग्री और विषयवार अभ्यास।</p><a class="btn" href="#resources">सामग्री देखें</a></article>
+ </div>
+</section>
+<section id="resources" style="margin-top:42px">
+ <div class="section-head"><h2>अध्ययन सामग्री</h2><p>विषयवार तैयारी के लिए उपयोगी क्षेत्र</p></div>
+ <div class="feature-grid">
+  <div class="feature"><div class="icon">📜</div><strong>इतिहास</strong><small>भारत व राजस्थान इतिहास</small></div>
+  <div class="feature"><div class="icon">🌍</div><strong>भूगोल</strong><small>भारत, विश्व व राजस्थान</small></div>
+  <div class="feature"><div class="icon">⚖️</div><strong>राजव्यवस्था</strong><small>संविधान व शासन</small></div>
+  <div class="feature"><div class="icon">💰</div><strong>अर्थव्यवस्था</strong><small>आर्थिक अवधारणाएँ</small></div>
+  <div class="feature"><div class="icon">🔬</div><strong>विज्ञान</strong><small>भौतिकी, रसायन, जीवविज्ञान</small></div>
+  <div class="feature"><div class="icon">🧠</div><strong>रीजनिंग</strong><small>तर्क व मानसिक योग्यता</small></div>
+  <div class="feature"><div class="icon">➗</div><strong>गणित</strong><small>गणितीय अभ्यास</small></div>
+  <div class="feature"><div class="icon">📰</div><strong>करेंट अफेयर्स</strong><small>समसामयिक घटनाएँ</small></div>
+ </div>
+</section>
+<section id="practice" style="margin-top:42px">
+ <div class="section-head"><h2>डेमो MCQ टेस्ट</h2><p>एक छोटा अभ्यास टेस्ट देकर देखें</p></div>
+ <div id="quiz">
+  <div id="question" style="font-size:1.2rem;font-weight:750"></div><div id="options"></div>
+  <div id="feedback"></div><button class="btn" id="next" style="display:none" onclick="nextQuestion()">अगला प्रश्न</button>
+  <div id="score" style="margin-top:12px"></div>
+ </div>
+</section>
+<section id="contact" style="margin-top:42px">
+ <div class="section-head"><h2>हमसे संपर्क करें</h2><p>कोर्स, नोट्स या सहयोग के बारे में जानकारी</p></div>
+ <div class="card" style="max-width:700px">
+  <p>यह संपर्क फॉर्म अभी डेमो है। इसे संदेश भेजने के लिए वास्तविक ईमेल/सर्वर से जोड़ना होगा।</p>
+  <input placeholder="आपका नाम"><input placeholder="ईमेल या मोबाइल नंबर"><textarea rows="4" placeholder="अपना संदेश लिखें"></textarea><button class="btn" onclick="alert('यह डेमो फॉर्म है। लाइव वेबसाइट पर संदेश भेजने के लिए इसे सर्वर से जोड़ना होगा।')">संदेश भेजें</button>
+ </div>
+</section>
+</main>
+<footer><div class="brand">📘 <span>Exam</span> Pathshala</div><p>सीखें • अभ्यास करें • सफल हों</p><small>यह वेबसाइट एक शुरुआती डेमो है। सामग्री, टेस्ट, लॉगिन और पेमेंट सुविधाओं को आगे जोड़ा जा सकता है।</small></footer>
+<script>
+const qs=[
+ {q:"राजस्थान की राजधानी कौन-सी है?",o:["जोधपुर","जयपुर","उदयपुर","बीकानेर"],a:1,ex:"जयपुर राजस्थान की राजधानी है।"},
+ {q:"भारतीय संविधान कब लागू हुआ?",o:["15 अगस्त 1947","26 नवंबर 1949","26 जनवरी 1950","2 अक्टूबर 1950"],a:2,ex:"भारतीय संविधान 26 जनवरी 1950 को लागू हुआ।"},
+ {q:"सौरमंडल का सबसे बड़ा ग्रह कौन-सा है?",o:["पृथ्वी","मंगल","शनि","बृहस्पति"],a:3,ex:"बृहस्पति (Jupiter) सौरमंडल का सबसे बड़ा ग्रह है।"}
+];let idx=0,score=0,answered=false;
+function render(){answered=false;document.getElementById("question").textContent=(idx+1)+". "+qs[idx].q;let box=document.getElementById("options");box.innerHTML="";qs[idx].o.forEach((v,i)=>{let b=document.createElement("button");b.className="option";b.style.width="100%";b.style.textAlign="left";b.textContent=v;b.onclick=()=>answer(i);box.appendChild(b)});document.getElementById("feedback").textContent="";document.getElementById("next").style.display="none";document.getElementById("score").textContent="प्रश्न "+(idx+1)+" / "+qs.length}
+function answer(i){if(answered)return;answered=true;if(i===qs[idx].a){score++;document.getElementById("feedback").textContent="सही उत्तर! "+qs[idx].ex;document.getElementById("feedback").style.color="green"}else{document.getElementById("feedback").textContent="गलत उत्तर। "+qs[idx].ex;document.getElementById("feedback").style.color="#b33"}document.querySelectorAll(".option").forEach(b=>b.disabled=true);document.getElementById("next").style.display="inline-block"}
+function nextQuestion(){idx++;if(idx>=qs.length){document.getElementById("question").textContent="टेस्ट पूरा हुआ!";document.getElementById("options").innerHTML="";document.getElementById("feedback").textContent="आपका स्कोर: "+score+" / "+qs.length;document.getElementById("next").style.display="none";document.getElementById("score").textContent="फिर से अभ्यास करने के लिए पेज रीफ्रेश करें";return}render()}render();
+</script>
+</body></html>
